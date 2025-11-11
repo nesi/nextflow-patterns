@@ -1,5 +1,7 @@
 # simple workflow
 
+![alt text](assets/simple_workflow.png)
+
 ## Running
 
 In an interactive session with the Nextflow module loaded: `nextflow run simple`.
